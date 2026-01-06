@@ -1,0 +1,28 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  overflow: hidden;
+  background: black;
+  font-family: Arial, sans-serif;
+  color: #00ff00;
+}
+
+canvas {
+  display: block;
+}
+
+.message {
+  position: absolute;
+  top: 50%;
+  width: 100%;
+  text-align: center;
+  transform: translateY(-50%);
+  color: #ffffff;
+  font-size: 2.5em;
+  letter-spacing: 2px;
+  text-shadow: 0 0 10px #fff;
+}
